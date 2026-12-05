@@ -1,0 +1,58 @@
+==== build Sat 12/05/2026 11:22:39.66 ==== 
+-- Building for: Visual Studio 18 2026
+-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.26300.
+-- The C compiler identification is MSVC 19.51.36257.0
+-- The CXX compiler identification is MSVC 19.51.36257.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/18/Community/VC/Tools/MSVC/14.51.36231/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- found dllmain.cpp -> C:/Users/abdul/Desktop/vv/vv/dllmain.cpp
+-- found overlay.cpp -> C:/Users/abdul/Desktop/vv/vv/overlay.cpp
+-- found lua.cpp -> C:/Users/abdul/Desktop/vv/vv/lua.cpp
+-- found menu.cpp -> C:/Users/abdul/Desktop/vv/vv/menu.cpp
+-- found auth.cpp -> C:/Users/abdul/Desktop/vv/vv/auth.cpp
+-- found config.cpp -> C:/Users/abdul/Desktop/vv/vv/config.cpp
+-- found main.cpp -> C:/Users/abdul/Desktop/vv/vv/main.cpp
+-- Configuring done (8.3s)
+-- Generating done (0.2s)
+-- Build files have been written to: C:/Users/abdul/Desktop/vv/vv/build
+MSBuild version 18.10.1-1.26427.6+3cd27c13e for .NET Framework
+
+  1>Checking Build System
+  Building Custom Rule C:/Users/abdul/Desktop/vv/vv/CMakeLists.txt
+  main.cpp
+  AryaInjector.vcxproj -> C:\Users\abdul\Desktop\vv\vv\build\Release\AryaInjector.exe
+  Building Custom Rule C:/Users/abdul/Desktop/vv/vv/CMakeLists.txt
+  imgui.cpp
+  imgui_draw.cpp
+  imgui_tables.cpp
+  imgui_widgets.cpp
+  imgui_impl_dx11.cpp
+  imgui_impl_win32.cpp
+  Generating Code...
+  imgui.vcxproj -> C:\Users\abdul\Desktop\vv\vv\build\Release\imgui.lib
+  Building Custom Rule C:/Users/abdul/Desktop/vv/vv/CMakeLists.txt
+  buffer.c
+  hook.c
+  trampoline.c
+  hde64.c
+  Generating Code...
+  minhook.vcxproj -> C:\Users\abdul\Desktop\vv\vv\build\Release\minhook.lib
+  Building Custom Rule C:/Users/abdul/Desktop/vv/vv/CMakeLists.txt
+  dllmain.cpp
+  overlay.cpp
+  lua.cpp
+  menu.cpp
+  auth.cpp
+C:\Users\abdul\Desktop\vv\vv\menu.cpp(223,49): error C3861: 'SelPlayer': identifier not found [C:\Users\abdul\Desktop\vv\vv\build\AryaOverlay.vcxproj]
+C:\Users\abdul\Desktop\vv\vv\menu.cpp(233,62): error C3861: 'SelPlayer': identifier not found [C:\Users\abdul\Desktop\vv\vv\build\AryaOverlay.vcxproj]
+C:\Users\abdul\Desktop\vv\vv\menu.cpp(237,41): error C3861: 'SelPlayer': identifier not found [C:\Users\abdul\Desktop\vv\vv\build\AryaOverlay.vcxproj]
+  config.cpp
+  Generating Code...
